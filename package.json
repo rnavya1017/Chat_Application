@@ -1,11 +1,21 @@
 {
-  "name": "namma-chat-pro",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.0",
+    "express": "^5.1.0",
+    "request": "^2.88.2",
+    "socket.io": "^4.8.1"
+  },
+  "name": "chat-app",
   "version": "1.0.0",
+  "main": "server.js",
   "scripts": {
-    "install:client": "cd client && npm install",
-    "install:server": "cd server && npm install",
-    "build:client": "cd client && npm run build",
-    "start": "cd server && node index.js",
-    "postinstall": "npm run install:server && npm run install:client && npm run build:client"
-  }
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
 }
